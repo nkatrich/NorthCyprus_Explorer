@@ -1,0 +1,203 @@
+body{
+    margin: 0;
+    background-color: rgb(61, 61, 61);
+    overflow-x: hidden;
+    transition: transform 0.4s;
+}
+
+h1, h2, h3, p, a, figcaption, button, li{
+    color: white;
+    font-family: 'Roboto', sans-serif;
+}
+
+noscript {
+    color: white;
+    background-color: red;
+    padding: 1px;
+    position: fixed;
+    width: 100%;
+    text-align: center;
+    z-index: 10;
+}
+
+.hfirstproject {
+    
+}
+
+.header {
+    background-color: rgb(52, 52, 52);
+    padding: 10px;
+    margin-bottom: 25px;
+    border-bottom-left-radius: 100px;
+    border-bottom-right-radius: 100px;
+}
+
+.fourproject {
+    background: linear-gradient(to right, rgb(66, 236, 255) 45%, rgb(179, 255, 0) 55%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-align: center;
+}
+
+.HCJ {
+    background: rgb(52, 52, 52);
+    padding: 25px;
+    font-size: 18px;
+    font-weight: 1000;
+    text-align: center;
+    clip-path: polygon(50% 0%, 100% 100%, 0% 100%);
+    border-bottom-left-radius: 40px;
+    border-bottom-right-radius: 40px;
+    margin-bottom: 0;
+    margin-top: 0;
+}
+
+.maincontent {
+    background: rgb(52, 52, 52);
+    border-bottom-right-radius: 20px;
+    border-bottom-left-radius: 20px;
+    margin-top: 0px;
+    margin-left: 27px;
+    margin-right: 27px;
+    text-align: center;
+    padding-left: 30px;
+    padding-right: 30px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+h2 {
+    border: rgb(52, 52, 52) 10px solid;
+    border-top: none;
+    border-bottom: none;
+    margin-left: 27px;
+    margin-right: 27px;
+    padding-top: 30px;
+    padding-bottom: 30px;
+    margin-bottom: 0;
+    margin-top: 0;
+    background: url("images/mounts.webp" );
+    background-position: right;
+    font-weight: 800;
+    font-size: 28px;
+}
+
+.total {
+    background: none;
+}
+
+ul {
+    list-style-position: inside;
+}
+
+li::marker {
+    font-size: 25px;
+    color: rgb(255, 127, 0);
+}
+
+.Kodland {
+    height: 400px;
+    width: 400px;
+}
+
+button {
+    position: relative;
+    bottom: 1115px;
+    left: 710px;
+    background-color: rgb(52, 52, 52);
+    padding: 5px;
+    padding-left: 10px;
+    cursor: pointer;
+}
+
+.found {
+    color: lightgreen;
+    position: relative;
+    right: 1000px;
+    bottom: 800px;
+    font-weight: 1000;
+    transform: rotate(330deg);
+}
+
+.animationimages {
+
+}
+
+.divfirst {
+    display: flex;
+    justify-content: center;
+}
+
+.first {
+    height: 400px;
+    width: 600px;
+    animation: firstimg 5s infinite ;
+}
+
+@keyframes firstimg {
+    0%{
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0;
+    }
+
+    100%{
+        opacity: 1;
+    }
+}
+
+.divsecond {
+    display: flex;
+    justify-content: center;
+}
+
+.second {
+    height: 400px;
+    width: 600px;
+    animation: secondimg 3s infinite;
+}
+
+@keyframes secondimg {
+    0% {
+        transform: translateX(0px);
+    }
+    25% {
+        transform: translateX(50px);
+    }
+    50% {
+        transform: translateX(0px);
+    }
+    75% {
+        transform:translateX(-50px);
+    }
+    100% {
+        transform: translateX(0px);
+    }
+}
+
+.divthird {
+    display: flex;
+    justify-content: center;
+}
+
+.third {
+    height: 400px;
+    width: 600px;
+    animation: thirdimg 1s infinite;
+}
+
+@keyframes thirdimg {
+    0% {
+        filter: saturate(1);
+    }
+    50% {
+        filter: saturate(5);
+    }
+    100% {
+        filter: saturate(1);
+    }
+}

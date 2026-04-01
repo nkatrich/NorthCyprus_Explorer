@@ -1,0 +1,329 @@
+body{
+    margin: 0;
+    background-color: rgb(61, 61, 61);
+    overflow-x: hidden;
+    overflow: hidden;
+}
+
+h1, h2, h3, p, a, figcaption, button, textarea{
+    color: white;
+    font-family: 'Roboto', sans-serif;
+}
+
+noscript {
+    color: white;
+    background-color: red;
+    padding: 1px;
+    position: fixed;
+    width: 100%;
+    text-align: center;
+    z-index: 10;
+}
+
+header {
+    background-color: rgb(52, 52, 52);
+    height: 131px;
+    display: flex; 
+    align-items: center; 
+    justify-content: space-between; 
+    padding: 0 20px; 
+    position: sticky;
+    top: 0;
+    left: 0;
+    z-index: 50;
+}
+
+.logohead {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 150px;
+}
+
+.navhead{
+    display: flex;
+    justify-content: space-between;
+    gap: 25px;
+    margin-left: 50px;
+}
+
+.about{
+    text-decoration: none;
+    color: white;
+    transition: transform 0.45s, color 0.45s;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.about:hover{
+    color:rgb(255, 127, 0);
+    transition: transform 0.45s;
+}
+
+.support{
+    text-decoration: none;
+    color: white;
+    transition: transform 0.45s, color 0.45s;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.support:hover{
+    color:rgb(255, 127, 0);
+    transition: transform 0.45s;
+}
+
+.more{
+    text-decoration: none;
+    color: white;
+    transition: transform 0.45s, color 0.45s;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.more:hover{
+    color:rgb(255, 127, 0); 
+    transition: transform 0.45s;
+}
+
+.blog{
+    text-decoration: none;
+    color: white;
+    transition: transform 0.45s, color 0.45s;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.blog:hover{
+    color:rgb(255, 127, 0);
+    transition: transform 0.45s;
+}
+
+.ikonshead {
+    display: flex;
+    gap: 25px; 
+    margin-right: 60px;
+}
+
+.ikonshead{
+    height: 55px;
+}
+
+.fbook{
+    transition: transform 0.2s ease;
+}
+
+.fbook:hover{
+    transform: translateY(-5px);
+}
+
+.tg{
+    transition: transform 0.2s ease;
+}
+
+.tg:hover{
+    transform: translateY(-5px);
+}
+
+.divtextarea {
+    display: flex;
+    justify-content: start;
+    position: relative;
+    top: 510px;
+    margin-left: 30px;
+}
+
+input {
+    resize: none;
+    outline: none;
+    background-color: rgb(52, 52, 52);
+    color: white;
+    border: none;
+    width: 700px;
+    height: 60px;
+    border-top-left-radius: 20px;
+    border-bottom-left-radius: 20px;
+    font-size: 18px;
+    font-weight: 800;
+    padding-left: 20px;
+}
+
+
+input::placeholder {
+    font-size: 16px;
+    font-weight: 800;
+    color: rgb(255, 127, 0);
+}
+
+.send {
+    background-color: rgb(0, 173, 12);
+    padding: 8px;
+    padding-right: 20px;
+    position: absolute;
+    left: 753px;
+    top: 641px;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    border: none;
+    height: 62px;
+    cursor: pointer;
+    transition: background-color 0.45s;
+}
+
+.send:hover {
+    background-color: rgb(0, 137, 9);
+}
+
+.paperclip {
+    z-index: 10;
+    position: relative;
+    top: 8px;
+    right: 60px;
+    filter: brightness(0);
+    cursor: pointer;
+    transition: filter 0.30s;
+}
+
+.paperclip:hover {
+    filter: brightness(2);
+}
+
+.diverror {
+    position: relative;
+    right: -200px;
+    bottom: -1px;
+    display: none;
+}
+
+@keyframes newchat {
+    0% {
+        opacity: 0;
+        transform: translateY(100px);
+    }
+    100% {
+        transform: translateY(0px);
+        opacity: 1;
+    }
+}
+
+.error {
+    position: relative;
+    right: -150px;
+    color: red;
+    letter-spacing: 3px;
+}
+
+.imgerror {
+    position: relative;
+    top: 13px;
+    left: 5px;
+    border-radius: 100px;
+    animation: 3s imgerror infinite;
+    animation-delay: 1s;
+}
+
+@keyframes imgerror {
+    0% {
+        filter: brightness(1);
+    }
+    50% {
+        filter: brightness(0.5);
+    }
+    100% {
+        filter: brightness(1);
+    }
+}
+
+.reasonerror {
+    color: red;
+    letter-spacing: 3px;
+    position: relative;
+    right: 20px;
+}
+
+.newchat {
+    position: relative;
+    right: -320px;
+    letter-spacing: 3px;
+}
+
+.line {
+    background-color: rgb(52, 52, 52);
+    transform: rotate(90deg);
+    width: 100%;
+    height: 15px;
+    position: relative;
+    left: 100px;
+    border: none;
+}
+
+.aside {
+
+}
+
+.divcars {
+    position: absolute;
+    left: 905px;
+    bottom: 20px;
+    background: linear-gradient(135deg, rgb(0, 173, 12), rgb(0, 47, 3));
+    padding-bottom: 50px;
+    background-size: 300% 100%;
+    animation: 4s firstgradient infinite, 14s firstimg infinite 2s;
+    margin-right: 100px;
+    transform: translateX(700px);
+}
+
+@keyframes firstgradient {
+    0% {
+        background-position: 50% 100%;
+    }
+    50% {
+        background-position: 100% 200%;
+    }
+    100% {
+        background-position: 50% 100%;
+    }
+}
+
+@keyframes firstimg {
+    0% {
+        transform: translateX(700px);
+    }
+    25% {
+        transform: translateX(0px);
+    }
+    75% {
+        transform: translateX(0px);
+    }
+    100% {
+        transform: translateX(700px);
+    }
+}
+
+.cars {
+    width: 600px;
+    height: 300px;
+    object-fit: cover;
+}
+
+.descars {
+    font-size: 18px;
+    font-weight: bold;
+    padding: 15px;
+    position: relative;
+    bottom: -10px;
+}
+
+.divcasino {
+
+}
+
+@keyframes  {
+
+}
+
+.casino {
+    width: 600px;
+    height: 300px;
+    object-fit: cover;
+}
